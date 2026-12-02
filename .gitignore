@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Node modules (if you add npm later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Browser data
+*.log
+*.cache
+*.tmp
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Local storage (optional - uncomment if you want to keep scores)
+# *.json

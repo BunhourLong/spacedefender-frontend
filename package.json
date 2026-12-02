@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "playwright": "1.63.0"
+  },
+  "name": "space-defender",
+  "scripts": {
+    "test": "node --test"
+  },
+  "private": true
+}
